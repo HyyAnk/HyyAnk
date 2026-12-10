@@ -23,12 +23,20 @@ jobs:
           echo "RUN_STARTED_AT=$(date +%s)" >> "$GITHUB_ENV"
           printf '\033[2m%s\033[0m \033[36m[INFO]\033[0m [T:github-actions] [P:${{ github.repository_owner }}] [STEP:startup] mode=scheduled-or-manual concurrency=1 automation=GitHub-Actions-CDP-free profiles=1\n' "$(date -u +%H:%M:%S)"
 
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate snake SVG
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=%237ec8b8&color_dots=%230d1117,%23192230,%2327484f,%23f2c572,%23d9483b
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Creative pulse SVG
+        run: python3 scripts/generate_pulse.py --username "${{ github.repository_owner }}" --output dist/creative-pulse.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

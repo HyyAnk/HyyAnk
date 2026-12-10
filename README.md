@@ -93,7 +93,7 @@ I am most interested in creative tools, AI-assisted media workflows, browser-nat
 
 ## Creative pulse
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HyyAnk&bg_color=0d1117&color=efe6d5&line=f2c572&point=d9483b&area=true&area_color=23383b&hide_border=true&custom_title=SIXTH%20STATION%20PULSE" width="100%" alt="HyyAnk GitHub activity graph" />
+<img src="https://raw.githubusercontent.com/HyyAnk/HyyAnk/output/creative-pulse.svg" width="100%" alt="HyyAnk 31-day GitHub contribution pulse" />
 
 <br>
 
