@@ -1,43 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="signal-title signal-desc">
-  <title id="signal-title">Eternity by HyyAnk at 128 BPM</title>
-  <desc id="signal-desc">A red, black, and cyan concept music player with independently animated equalizer bars.</desc>
+  <title id="signal-title">Eternity by HyyAnk — Sea Railway Signal (128 BPM)</title>
+  <desc id="signal-desc">A Spirited Away night train inspired audio visualizer in sumi indigo, spirit gold, mist jade, and lantern vermilion.</desc>
 
   <defs>
     <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#11161c"/>
-      <stop offset="0.52" stop-color="#080a0d"/>
-      <stop offset="1" stop-color="#0d1116"/>
+      <stop offset="0" stop-color="#131924"/>
+      <stop offset="0.55" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#10151e"/>
     </linearGradient>
-    <radialGradient id="cover" cx="35%" cy="28%" r="85%">
-      <stop offset="0" stop-color="#34121a"/>
-      <stop offset="0.58" stop-color="#120b0f"/>
-      <stop offset="1" stop-color="#050608"/>
+    <radialGradient id="cover" cx="50%" cy="42%" r="75%">
+      <stop offset="0" stop-color="#282338"/>
+      <stop offset="0.58" stop-color="#121620"/>
+      <stop offset="1" stop-color="#090c11"/>
     </radialGradient>
+    <linearGradient id="gold-bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#7c5218"/>
+      <stop offset="0.55" stop-color="#f2c572"/>
+      <stop offset="1" stop-color="#ffe7ad"/>
+    </linearGradient>
+    <linearGradient id="jade-bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#225752"/>
+      <stop offset="0.58" stop-color="#7ec8b8"/>
+      <stop offset="1" stop-color="#bdeee3"/>
+    </linearGradient>
     <linearGradient id="red-bar" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0" stop-color="#7d1227"/>
-      <stop offset="0.55" stop-color="#f02e4d"/>
-      <stop offset="1" stop-color="#ff5871"/>
+      <stop offset="0" stop-color="#6e211b"/>
+      <stop offset="0.58" stop-color="#d9483b"/>
+      <stop offset="1" stop-color="#f5887d"/>
     </linearGradient>
-    <linearGradient id="cyan-bar" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0" stop-color="#006d7d"/>
-      <stop offset="0.58" stop-color="#00d9f5"/>
-      <stop offset="1" stop-color="#8cf4ff"/>
-    </linearGradient>
-    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
-      <path d="M42 0H0V42" fill="none" stroke="#8aa0ad" stroke-opacity=".055"/>
+    <pattern id="sea-lines" width="60" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 14h24M34 26h18" stroke="#7ec8b8" stroke-opacity=".06" stroke-width="1"/>
     </pattern>
-    <filter id="red-glow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
+    <filter id="gold-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="cyan-glow" x="-60%" y="-60%" width="220%" height="220%">
+    <filter id="jade-glow" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
 
   <style>
-    .ui { font-family: "Segoe UI", Arial, sans-serif; }
+    .ui { font-family: Georgia, "Times New Roman", serif; }
+    .sans { font-family: "Segoe UI", Arial, sans-serif; }
     .mono { font-family: Consolas, "Courier New", monospace; }
     .bar {
       transform-box: fill-box;
@@ -46,7 +52,6 @@
       animation-iteration-count: infinite;
       will-change: transform;
     }
-    /* 128 BPM remains the metadata reference; the visual field runs at half-speed for a calmer read. */
     .b01 { animation-name: beat-a; animation-duration: 1.875s; animation-delay: -.36s; }
     .b02 { animation-name: beat-f; animation-duration: 2.34375s; animation-delay: -1.62s; }
     .b03 { animation-name: beat-c; animation-duration: 1.40625s; animation-delay: -.58s; }
@@ -82,95 +87,96 @@
     .b33 { animation-name: beat-f; animation-duration: 2.109375s; animation-delay: -1.10s; }
     .b34 { animation-name: beat-a; animation-duration: 1.40625s; animation-delay: -.16s; }
 
-    @keyframes beat-a { 0% { transform: scaleY(.18) } 16% { transform: scaleY(.72) } 31% { transform: scaleY(.34) } 57% { transform: scaleY(.96) } 76% { transform: scaleY(.43) } 100% { transform: scaleY(.61) } }
-    @keyframes beat-b { 0% { transform: scaleY(.52) } 13% { transform: scaleY(.22) } 39% { transform: scaleY(.88) } 58% { transform: scaleY(.47) } 84% { transform: scaleY(1) } 100% { transform: scaleY(.35) } }
-    @keyframes beat-c { 0% { transform: scaleY(.28) } 21% { transform: scaleY(.94) } 44% { transform: scaleY(.41) } 62% { transform: scaleY(.66) } 79% { transform: scaleY(.19) } 100% { transform: scaleY(.82) } }
-    @keyframes beat-d { 0% { transform: scaleY(.79) } 18% { transform: scaleY(.37) } 35% { transform: scaleY(.59) } 54% { transform: scaleY(.25) } 73% { transform: scaleY(.91) } 100% { transform: scaleY(.48) } }
-    @keyframes beat-e { 0% { transform: scaleY(.31) } 12% { transform: scaleY(.55) } 28% { transform: scaleY(.24) } 49% { transform: scaleY(1) } 68% { transform: scaleY(.62) } 87% { transform: scaleY(.36) } 100% { transform: scaleY(.74) } }
-    @keyframes beat-f { 0% { transform: scaleY(.68) } 24% { transform: scaleY(.29) } 43% { transform: scaleY(.81) } 64% { transform: scaleY(.17) } 82% { transform: scaleY(.58) } 100% { transform: scaleY(.92) } }
-    @keyframes beat-g { 0% { transform: scaleY(.23) } 19% { transform: scaleY(.63) } 34% { transform: scaleY(.97) } 51% { transform: scaleY(.39) } 71% { transform: scaleY(.76) } 100% { transform: scaleY(.27) } }
-    @keyframes beat-h { 0% { transform: scaleY(.89) } 15% { transform: scaleY(.46) } 33% { transform: scaleY(.21) } 53% { transform: scaleY(.71) } 69% { transform: scaleY(.38) } 91% { transform: scaleY(1) } 100% { transform: scaleY(.57) } }
+    @keyframes beat-a { 0% { transform: scaleY(.18) } 16% { transform: scaleY(.72) } 31% { transform: scaleY(.34) } 57% { transform: scaleY(.92) } 76% { transform: scaleY(.43) } 100% { transform: scaleY(.61) } }
+    @keyframes beat-b { 0% { transform: scaleY(.52) } 13% { transform: scaleY(.22) } 39% { transform: scaleY(.85) } 58% { transform: scaleY(.47) } 84% { transform: scaleY(.98) } 100% { transform: scaleY(.35) } }
+    @keyframes beat-c { 0% { transform: scaleY(.28) } 21% { transform: scaleY(.90) } 44% { transform: scaleY(.41) } 62% { transform: scaleY(.66) } 79% { transform: scaleY(.19) } 100% { transform: scaleY(.82) } }
+    @keyframes beat-d { 0% { transform: scaleY(.79) } 18% { transform: scaleY(.37) } 35% { transform: scaleY(.59) } 54% { transform: scaleY(.25) } 73% { transform: scaleY(.89) } 100% { transform: scaleY(.48) } }
+    @keyframes beat-e { 0% { transform: scaleY(.31) } 12% { transform: scaleY(.55) } 28% { transform: scaleY(.24) } 49% { transform: scaleY(.96) } 68% { transform: scaleY(.62) } 87% { transform: scaleY(.36) } 100% { transform: scaleY(.74) } }
+    @keyframes beat-f { 0% { transform: scaleY(.68) } 24% { transform: scaleY(.29) } 43% { transform: scaleY(.81) } 64% { transform: scaleY(.17) } 82% { transform: scaleY(.58) } 100% { transform: scaleY(.90) } }
+    @keyframes beat-g { 0% { transform: scaleY(.23) } 19% { transform: scaleY(.63) } 34% { transform: scaleY(.94) } 51% { transform: scaleY(.39) } 71% { transform: scaleY(.76) } 100% { transform: scaleY(.27) } }
+    @keyframes beat-h { 0% { transform: scaleY(.86) } 15% { transform: scaleY(.46) } 33% { transform: scaleY(.21) } 53% { transform: scaleY(.71) } 69% { transform: scaleY(.38) } 91% { transform: scaleY(.98) } 100% { transform: scaleY(.57) } }
     @keyframes orbit { to { transform: rotate(360deg) } }
-    @keyframes orbit-reverse { to { transform: rotate(-360deg) } }
-    @keyframes scan { 0%, 100% { transform: translateY(-18px); opacity: 0 } 15%, 75% { opacity: .55 } 90% { transform: translateY(190px); opacity: 0 } }
-    .orbit-a, .orbit-b { transform-box: fill-box; transform-origin: 50% 50%; }
-    .orbit-a { animation: orbit 18s linear infinite; }
-    .orbit-b { animation: orbit-reverse 13s linear infinite; }
-    .scan { animation: scan 8s ease-in-out infinite; }
+    @keyframes float-mask { 0%, 100% { transform: translateY(0px) } 50% { transform: translateY(-4px) } }
+    .orbit-a { transform-box: fill-box; transform-origin: 50% 50%; animation: orbit 26s linear infinite; }
+    .mask-float { animation: float-mask 5.5s ease-in-out infinite; }
 
     @media (prefers-reduced-motion: reduce) {
-      .bar { animation: none !important; transform: scaleY(.58); }
-      .orbit-a, .orbit-b, .scan { animation: none !important; }
+      .bar { animation: none !important; transform: scaleY(.55); }
+      .orbit-a, .mask-float { animation: none !important; }
     }
   </style>
 
-  <rect width="1200" height="330" fill="#050608"/>
-  <rect width="1200" height="330" fill="url(#grid)"/>
-  <rect x="22" y="22" width="1156" height="286" rx="22" fill="url(#panel)" stroke="#26323a" stroke-width="2"/>
-  <path d="M46 23H266" stroke="#f02e4d" stroke-width="3"/>
-  <path d="M974 307h180" stroke="#00d9f5" stroke-width="3"/>
+  <rect width="1200" height="330" fill="#0d1117"/>
+  <rect width="1200" height="330" fill="url(#sea-lines)"/>
+  <rect x="22" y="22" width="1156" height="286" rx="20" fill="url(#panel)" stroke="#2b3544" stroke-width="2"/>
+  <path d="M52 23H300" stroke="#d9483b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M930 307h218" stroke="#f2c572" stroke-width="3" stroke-linecap="round"/>
 
-  <g aria-label="Eternity artwork">
-    <rect x="54" y="54" width="172" height="222" rx="15" fill="url(#cover)" stroke="#5d2631"/>
-    <path d="M54 80h172M54 250h172" stroke="#f02e4d" stroke-opacity=".32"/>
-    <circle cx="140" cy="165" r="61" fill="none" stroke="#f02e4d" stroke-width="2" stroke-dasharray="3 9" class="orbit-a"/>
-    <g class="orbit-b">
-      <rect x="97" y="122" width="86" height="86" rx="12" fill="none" stroke="#00d9f5" stroke-width="2" transform="rotate(45 140 165)"/>
+  <g aria-label="Kaonashi Sea Train emblem">
+    <rect x="54" y="54" width="172" height="222" rx="15" fill="url(#cover)" stroke="#4c3e35" stroke-width="1.5"/>
+    <path d="M54 84h172M54 246h172" stroke="#f2c572" stroke-opacity=".28"/>
+    <circle cx="140" cy="165" r="60" fill="none" stroke="#f2c572" stroke-opacity=".42" stroke-width="1.5" stroke-dasharray="2 8" class="orbit-a"/>
+    <g class="mask-float">
+      <ellipse cx="140" cy="165" rx="34" ry="44" fill="#efe6d5" stroke="#d9483b" stroke-opacity=".55" stroke-width="1.5" filter="url(#gold-glow)"/>
+      <path d="M126 141l5 7-5 3-5-3zM154 141l5 7-5 3-5-3z" fill="#7c5d8d"/>
+      <ellipse cx="126" cy="158" rx="6.5" ry="4" fill="#171b24"/>
+      <ellipse cx="154" cy="158" rx="6.5" ry="4" fill="#171b24"/>
+      <path d="M125 166l1.5 11M155 166l-1.5 11" stroke="#7c5d8d" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M132 184q8 3 16 0" fill="none" stroke="#171b24" stroke-width="2.4" stroke-linecap="round"/>
     </g>
-    <circle cx="140" cy="165" r="34" fill="#080a0d" stroke="#f02e4d" stroke-width="3" filter="url(#red-glow)"/>
-    <text x="140" y="174" class="ui" text-anchor="middle" font-size="27" font-weight="800" fill="#f3f7f8" letter-spacing="-2">HA</text>
-    <path d="M71 71h42M71 258h26" stroke="#00d9f5" stroke-width="2"/>
-    <text x="140" y="91" class="mono" text-anchor="middle" font-size="10" fill="#95a7b1" letter-spacing="2">ETERNITY</text>
-    <text x="140" y="260" class="mono" text-anchor="middle" font-size="9" fill="#95a7b1" letter-spacing="1.5">HYYANK / 128</text>
-    <path d="M61 62h158" class="scan" stroke="#00d9f5" stroke-width="1" filter="url(#cyan-glow)"/>
+    <circle cx="80" cy="116" r="2.2" fill="#f2c572" filter="url(#gold-glow)"/>
+    <circle cx="202" cy="126" r="1.8" fill="#7ec8b8" filter="url(#jade-glow)"/>
+    <circle cx="194" cy="218" r="2" fill="#f2c572"/>
+    <text x="140" y="74" class="mono" text-anchor="middle" font-size="10" fill="#f2c572" letter-spacing="2">SIXTH STATION</text>
+    <text x="140" y="264" class="mono" text-anchor="middle" font-size="9" fill="#9fb0c0" letter-spacing="1.5">KAONASHI / 128</text>
   </g>
 
-  <g class="ui">
-    <text x="268" y="79" font-size="12" font-weight="700" fill="#f02e4d" letter-spacing="2.6">NOW PLAYING</text>
-    <text x="268" y="126" font-size="39" font-weight="800" fill="#f3f7f8" letter-spacing="-1.5">Eternity</text>
-    <text x="270" y="158" font-size="18" font-weight="600" fill="#a7b5bc">HyyAnk</text>
-    <line x1="268" y1="188" x2="464" y2="188" stroke="#33414a"/>
-    <text x="268" y="221" class="mono" font-size="14" fill="#00d9f5" letter-spacing="1.6">128 BPM</text>
-    <text x="268" y="248" class="mono" font-size="10" fill="#71818a" letter-spacing="1.2">CONCEPT SIGNAL / PROFILE EDITION</text>
+  <g>
+    <text x="268" y="79" class="mono" font-size="12" font-weight="700" fill="#d9483b" letter-spacing="2.4">SEA RAILWAY SIGNAL</text>
+    <text x="268" y="128" class="ui" font-size="40" font-weight="700" fill="#efe6d5" letter-spacing="-0.5">Eternity</text>
+    <text x="270" y="160" class="sans" font-size="17" font-weight="600" fill="#b4bfcc">HyyAnk — Spirit Gold</text>
+    <line x1="268" y1="188" x2="464" y2="188" stroke="#313c4b"/>
+    <text x="268" y="221" class="mono" font-size="14" fill="#7ec8b8" letter-spacing="1.6">128 BPM</text>
+    <text x="268" y="248" class="mono" font-size="10" fill="#7d8b99" letter-spacing="1.2">ABURAYA NIGHT TRAIN / LOOP</text>
   </g>
 
   <g aria-label="Independently animated audio equalizer">
-    <line x1="502" y1="250" x2="1157" y2="250" stroke="#26323a"/>
-    <rect class="bar b01" x="510" y="112" width="12" height="138" rx="6" fill="url(#cyan-bar)"/>
-    <rect class="bar b02" x="529" y="112" width="12" height="138" rx="6" fill="url(#cyan-bar)"/>
-    <rect class="bar b03" x="548" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b04" x="567" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
+    <line x1="502" y1="250" x2="1157" y2="250" stroke="#2c3747"/>
+    <rect class="bar b01" x="510" y="112" width="12" height="138" rx="6" fill="url(#jade-bar)"/>
+    <rect class="bar b02" x="529" y="112" width="12" height="138" rx="6" fill="url(#jade-bar)"/>
+    <rect class="bar b03" x="548" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
+    <rect class="bar b04" x="567" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
     <rect class="bar b05" x="586" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b06" x="605" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b07" x="624" y="112" width="12" height="138" rx="6" fill="url(#cyan-bar)"/>
-    <rect class="bar b08" x="643" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b09" x="662" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
+    <rect class="bar b06" x="605" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
+    <rect class="bar b07" x="624" y="112" width="12" height="138" rx="6" fill="url(#jade-bar)"/>
+    <rect class="bar b08" x="643" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
+    <rect class="bar b09" x="662" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
     <rect class="bar b10" x="681" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b11" x="700" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b12" x="719" y="112" width="12" height="138" rx="6" fill="url(#cyan-bar)"/>
-    <rect class="bar b13" x="738" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b14" x="757" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
+    <rect class="bar b11" x="700" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
+    <rect class="bar b12" x="719" y="112" width="12" height="138" rx="6" fill="url(#jade-bar)"/>
+    <rect class="bar b13" x="738" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
+    <rect class="bar b14" x="757" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
     <rect class="bar b15" x="776" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b16" x="795" y="112" width="12" height="138" rx="6" fill="url(#cyan-bar)"/>
-    <rect class="bar b17" x="814" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b18" x="833" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b19" x="852" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
+    <rect class="bar b16" x="795" y="112" width="12" height="138" rx="6" fill="url(#jade-bar)"/>
+    <rect class="bar b17" x="814" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
+    <rect class="bar b18" x="833" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
+    <rect class="bar b19" x="852" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
     <rect class="bar b20" x="871" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b21" x="890" y="112" width="12" height="138" rx="6" fill="url(#cyan-bar)"/>
-    <rect class="bar b22" x="909" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b23" x="928" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b24" x="947" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b25" x="966" y="112" width="12" height="138" rx="6" fill="url(#cyan-bar)"/>
+    <rect class="bar b21" x="890" y="112" width="12" height="138" rx="6" fill="url(#jade-bar)"/>
+    <rect class="bar b22" x="909" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
+    <rect class="bar b23" x="928" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
+    <rect class="bar b24" x="947" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
+    <rect class="bar b25" x="966" y="112" width="12" height="138" rx="6" fill="url(#jade-bar)"/>
     <rect class="bar b26" x="985" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b27" x="1004" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b28" x="1023" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b29" x="1042" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b30" x="1061" y="112" width="12" height="138" rx="6" fill="url(#cyan-bar)"/>
-    <rect class="bar b31" x="1080" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
+    <rect class="bar b27" x="1004" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
+    <rect class="bar b28" x="1023" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
+    <rect class="bar b29" x="1042" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
+    <rect class="bar b30" x="1061" y="112" width="12" height="138" rx="6" fill="url(#jade-bar)"/>
+    <rect class="bar b31" x="1080" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
     <rect class="bar b32" x="1099" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b33" x="1118" y="112" width="12" height="138" rx="6" fill="url(#red-bar)"/>
-    <rect class="bar b34" x="1137" y="112" width="12" height="138" rx="6" fill="url(#cyan-bar)"/>
-    <text x="510" y="91" class="mono" font-size="10" fill="#71818a" letter-spacing="1.3">INDEPENDENT FREQUENCY FIELD</text>
-    <text x="1150" y="278" class="mono" text-anchor="end" font-size="10" fill="#71818a">01:28 / LOOP</text>
+    <rect class="bar b33" x="1118" y="112" width="12" height="138" rx="6" fill="url(#gold-bar)"/>
+    <rect class="bar b34" x="1137" y="112" width="12" height="138" rx="6" fill="url(#jade-bar)"/>
+    <text x="510" y="91" class="mono" font-size="10" fill="#8996a6" letter-spacing="1.3">SEA RIPPLES &amp; LANTERN HARMONICS</text>
+    <text x="1150" y="278" class="mono" text-anchor="end" font-size="10" fill="#8996a6">01:28 / LOOP</text>
   </g>
 </svg>

@@ -1,23 +1,23 @@
 <div align="center">
-  <img src="./assets/hyyank-hero.gif" width="100%" alt="Animated HyyAnk kinetic wordmark" />
+  <img src="./assets/hyyank-hero.gif" width="100%" alt="Animated HyyAnk Sea Railway hero featuring Kaonashi sitting calmly by the train window at night" />
 </div>
 
 <br>
 
 <div align="center">
-  <a href="#selected-work"><img src="https://img.shields.io/badge/SELECTED_WORK-f02e4d?style=for-the-badge&labelColor=080a0d&color=f02e4d" alt="Selected work" /></a>
-  <a href="https://x.com/0x_HyyAnk"><img src="https://img.shields.io/badge/X_@0x__HyyAnk-00d9f5?style=for-the-badge&logo=x&logoColor=080a0d&labelColor=00d9f5&color=00d9f5" alt="Follow HyyAnk on X" /></a>
-  <a href="https://github.com/HyyAnk?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOS-f2f5f6?style=for-the-badge&logo=github&logoColor=080a0d&labelColor=f2f5f6&color=f2f5f6" alt="View all repositories" /></a>
+  <a href="#selected-work"><img src="https://img.shields.io/badge/SELECTED_WORK-d9483b?style=for-the-badge&labelColor=0d1117&color=d9483b" alt="Selected work" /></a>
+  <a href="https://x.com/0x_HyyAnk"><img src="https://img.shields.io/badge/X_@0x__HyyAnk-f2c572?style=for-the-badge&logo=x&logoColor=0d1117&labelColor=f2c572&color=f2c572" alt="Follow HyyAnk on X" /></a>
+  <a href="https://github.com/HyyAnk?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOS-7ec8b8?style=for-the-badge&logo=github&logoColor=0d1117&labelColor=7ec8b8&color=7ec8b8" alt="View all repositories" /></a>
 </div>
 
 <br>
 
 ## I design systems that move.
 
-I am Hoàng [Anh], a designer and maker working across product interfaces, visual systems, creative tools, and high-fidelity prototypes. I use code to push ideas beyond static frames and test how a design behaves in the real world.
+I am Hoàng [Anh], a designer and maker working across product interfaces, visual systems, creative tools, and high-fidelity prototypes. Like a quiet passenger on the Sixth Station train, I observe closely, explore beyond static frames, and use code to test how a design behaves in the real world.
 
 ```text
-PRODUCT THINKING  +  VISUAL DIRECTION  +  INTERACTION  +  PROTOTYPING
+PRODUCT THINKING  ·  VISUAL DIRECTION  ·  INTERACTION  ·  PROTOTYPING
 ```
 
 <br>
@@ -67,7 +67,7 @@ A local-first visual workspace for organizing images and text. The product combi
 
 ## The design loop
 
-<img src="./assets/design-process.gif" width="100%" alt="Animated design process from frame to explore, prototype, and ship" />
+<img src="./assets/design-process.gif" width="100%" alt="Animated Susuwatari soot sprite carrying a Konpeito star across Frame, Explore, Prototype, and Ship lantern stations" />
 
 The loop is deliberately non-linear. Framing sets direction, exploration creates options, and working prototypes reveal what static screens cannot.
 
@@ -87,23 +87,23 @@ I am most interested in creative tools, AI-assisted media workflows, browser-nat
 
 ## Creative signal
 
-<img src="https://raw.githubusercontent.com/HyyAnk/HyyAnk/main/assets/creative-signal.svg?v=2" width="100%" alt="Animated creative signal showing Eternity by HyyAnk at 128 BPM" />
+<img src="https://raw.githubusercontent.com/HyyAnk/HyyAnk/main/assets/creative-signal.svg?v=3" width="100%" alt="Animated Sea Railway signal showing Eternity by HyyAnk at 128 BPM" />
 
 <br>
 
 ## Creative pulse
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HyyAnk&bg_color=080a0d&color=c5d0d6&line=f02e4d&point=00d9f5&area=true&area_color=481722&hide_border=true&custom_title=CREATIVE%20PULSE" width="100%" alt="HyyAnk GitHub activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HyyAnk&bg_color=0d1117&color=efe6d5&line=f2c572&point=d9483b&area=true&area_color=23383b&hide_border=true&custom_title=SIXTH%20STATION%20PULSE" width="100%" alt="HyyAnk GitHub activity graph" />
 
 <br>
 
-<img src="./assets/hyyank-terminal.gif" width="100%" alt="Animated terminal typing npx create-HyyAnk-design" />
+<img src="./assets/hyyank-terminal.gif" width="100%" alt="Animated Sea Railway ticket typing npx create-HyyAnk-design" />
 
 <br>
 
 ## Contributions in motion
 
-<img src="https://raw.githubusercontent.com/HyyAnk/HyyAnk/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution graph" />
+<img src="https://raw.githubusercontent.com/HyyAnk/HyyAnk/output/github-contribution-grid-snake.svg" width="100%" alt="Animated Haku mist-jade contribution snake" />
 
 <br>
 
